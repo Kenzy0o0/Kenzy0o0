@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <em>CS & AI Student @ Cairo University</em>
+  <em> IS Student @ Cairo University</em>
 </p>
 
 <p align="center">
